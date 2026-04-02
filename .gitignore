@@ -1,0 +1,28 @@
+# Laravel
+api-laravel/.env
+api-laravel/vendor/
+api-laravel/storage/*.key
+api-laravel/storage/framework/cache/data/*
+api-laravel/storage/framework/sessions/*
+api-laravel/storage/framework/views/*
+api-laravel/database/database.sqlite
+api-laravel/database/database.sqlite-journal
+api-laravel/public/storage
+api-laravel/public/hot
+api-laravel/public/build
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
